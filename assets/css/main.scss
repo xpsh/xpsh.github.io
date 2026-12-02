@@ -41,3 +41,20 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+/* Sidebar: make link text and icons match the rest of the sidebar */
+.author__urls li,
+.author__urls li a {
+  font-size: 1rem !important;
+}
+
+.author__urls li a i,
+.author__urls li a .fas,
+.author__urls li a .fab,
+.author__urls li a .ai {
+  font-size: 1em !important;   /* icons follow their link's size */
+}
+
+/* Optional: name and bio */
+.author__name { font-size: 1.4rem; }
+.author__bio  { font-size: 1rem; }
